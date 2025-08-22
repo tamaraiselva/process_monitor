@@ -1,0 +1,6 @@
+{
+  "backend_url": "http://127.0.0.1:8000/api/processes/ingest/",
+  "api_key": "hPbyOaRIAAXqd8GkkA_4XzT8jBYXnVLQ",
+  "collect_interval_seconds": 0,
+  "send_timeout_seconds": 10
+}
